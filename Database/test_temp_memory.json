@@ -1,0 +1,2198 @@
+{
+    "48": {
+        "cluster_id": 48,
+        "template": "\\\"Bạn không có quyền thực hiện chức năng này! \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "92": {
+        "cluster_id": 92,
+        "template": "\\\"Không có kết quả trả về từ hệ thống QLHS. Chức năng <*> lý do <*> loại khách hàng <*> dịch vụ <*> loại thuê bao <*> liên hệ đầu mối chính sách khai báo bổ sung. \\\"",
+        "count": 99,
+        "anomaly_level": 0
+    },
+    "42": {
+        "cluster_id": 42,
+        "template": "\\\"Có lỗi xảy ra khi giao tiếp <*> <*> <*> <*> \\\"",
+        "count": 278,
+        "anomaly_level": 0
+    },
+    "119": {
+        "cluster_id": 119,
+        "template": "\\\"Username bạn nhập: “{0}” - password bạn nhập: “{1}” \\\"",
+        "count": 66,
+        "anomaly_level": 1
+    },
+    "368": {
+        "cluster_id": 368,
+        "template": "\\\"R4187092 - Căn cước công dân gắn chip không có thông tin ảnh khách hàng. vui lòng thực hiện lại bước nhận diện! \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "364": {
+        "cluster_id": 364,
+        "template": "<*> đăng nhập hoặc mật khẩu không đúng.|Username bạn nhập: <*> - password bạn nhập: <*> \\\"",
+        "count": 65,
+        "anomaly_level": 0
+    },
+    "20": {
+        "cluster_id": 20,
+        "template": "\\\"Thông tin màu đỏ là thông tin nhận diện không khớp với thông tin trên hệ thống. Tỷ lệ khớp thông tin: {0}%. Tỷ lệ khớp chân dung: <*> \\\"",
+        "count": 455,
+        "anomaly_level": 0
+    },
+    "12": {
+        "cluster_id": 12,
+        "template": "\\\"duration log error! \\\"",
+        "count": 1915,
+        "anomaly_level": 0
+    },
+    "15": {
+        "cluster_id": 15,
+        "template": "\\\"handle new log error \\\"",
+        "count": 1906,
+        "anomaly_level": 0
+    },
+    "87": {
+        "cluster_id": 87,
+        "template": "\\\"NV quản lý: {0} \\\"",
+        "count": 714,
+        "anomaly_level": 0
+    },
+    "10": {
+        "cluster_id": 10,
+        "template": "\\\"Quyền AI: \\\"",
+        "count": 1768,
+        "anomaly_level": 0
+    },
+    "34": {
+        "cluster_id": 34,
+        "template": "\\\"J1752 - <*> <*> <*> <*> <*> <*> <*> thành công! \\\"",
+        "count": 194,
+        "anomaly_level": 0
+    },
+    "46": {
+        "cluster_id": 46,
+        "template": "<*> <*> <*> không tồn tại hoặc không hoạt động \\\"",
+        "count": 100,
+        "anomaly_level": 0
+    },
+    "11": {
+        "cluster_id": 11,
+        "template": "\\\"Cảnh báo xác minh \\\"",
+        "count": 692,
+        "anomaly_level": 0
+    },
+    "17": {
+        "cluster_id": 17,
+        "template": "\\\"Gửi mã OTP đến số điện thoại {0} thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. User đã lưu {1} thiết bị : {2} không thể lưu thêm thiết bị. \\\"",
+        "count": 385,
+        "anomaly_level": 0
+    },
+    "6": {
+        "cluster_id": 6,
+        "template": "\\\"Quý khách vui lòng thực hiện một trong các cử động: Chớp mắt. cười. quay sang trái. quay sang phải \\\"",
+        "count": 1235,
+        "anomaly_level": 0
+    },
+    "4": {
+        "cluster_id": 4,
+        "template": "\\\"R4080153 - Thông tin KH khớp Dữ liệu Dân cư quốc gia do Bộ Công an quản lý. \\\"",
+        "count": 256,
+        "anomaly_level": 0
+    },
+    "37": {
+        "cluster_id": 37,
+        "template": "\\\"Đấu nối thành công các thuê bao : <*> \\\"",
+        "count": 111,
+        "anomaly_level": 0
+    },
+    "8": {
+        "cluster_id": 8,
+        "template": "\\\"Không tìm thấy <*> <*> thỏa mãn điều kiện tìm kiếm \\\"",
+        "count": 82,
+        "anomaly_level": 0
+    },
+    "44": {
+        "cluster_id": 44,
+        "template": "\\\"người được <*> hộ \\\"",
+        "count": 385,
+        "anomaly_level": 0
+    },
+    "3": {
+        "cluster_id": 3,
+        "template": "\\\"J1756 - User <*> không có cấu hình bỏ qua kiểm tra nợ cước. Vui lòng thử lại sau.! \\\"",
+        "count": 172,
+        "anomaly_level": 0
+    },
+    "1": {
+        "cluster_id": 1,
+        "template": "\\\"Đơn hàng tiếp nhận yêu cầu {0} mã {1} đã được tạo thành công và chuyển tới NVQL để tiếp tục kiểm tra/phê duyệt. Bạn có thực hiện gọi videocall để xác thực? \\\"",
+        "count": 114,
+        "anomaly_level": 0
+    },
+    "65": {
+        "cluster_id": 65,
+        "template": "\\\"Nếu chính sách không yêu cầu HS. vui lòng bỏ qua thông báo này! \\\"",
+        "count": 158,
+        "anomaly_level": 0
+    },
+    "36": {
+        "cluster_id": 36,
+        "template": "<*> \\\"",
+        "count": 212,
+        "anomaly_level": 0
+    },
+    "72": {
+        "cluster_id": 72,
+        "template": "\\\"Cảnh báo giao chỉ tiêu \\\"",
+        "count": 236,
+        "anomaly_level": 0
+    },
+    "31": {
+        "cluster_id": 31,
+        "template": "<*> thành công. \\\"",
+        "count": 88,
+        "anomaly_level": 0
+    },
+    "9": {
+        "cluster_id": 9,
+        "template": "\\\"Bạn có {0} giao dịch cần xác minh \\\"",
+        "count": 672,
+        "anomaly_level": 0
+    },
+    "135": {
+        "cluster_id": 135,
+        "template": "\\\"[4036002] Giấy tờ khách hàng đang đứng tên <*> thuê bao trả trước đang hoạt động. 0 đơn hàng chuyển mạng giữ số và 0 đơn hàng trên hệ thống Order. Vui lòng chọn loại hồ sơ là [Hợp đồng trả trước] (thay thế phiếu yêu cầu) để thao tác tiếp \\\"",
+        "count": 89,
+        "anomaly_level": 0
+    },
+    "39": {
+        "cluster_id": 39,
+        "template": "\\\"% TH/KH <*> (KH. TH): {0}% ({1}. {2}) \\\"",
+        "count": 1473,
+        "anomaly_level": 0
+    },
+    "2": {
+        "cluster_id": 2,
+        "template": "\\\". Chức năng {0} lý do {1} loại khách hàng {2} dịch vụ {3} loại thuê bao {4} liên hệ đầu mối chính sách khai báo bổ sung. \\\"",
+        "count": 135,
+        "anomaly_level": 0
+    },
+    "47": {
+        "cluster_id": 47,
+        "template": "\\\"Khong yeu cau dinh kem ho so \\\"",
+        "count": 12,
+        "anomaly_level": 0
+    },
+    "259": {
+        "cluster_id": 259,
+        "template": "\\\"Khong co thong tin <*> <*> \\\"",
+        "count": 17,
+        "anomaly_level": 0
+    },
+    "85": {
+        "cluster_id": 85,
+        "template": "\\\"Ngoại tỉnh \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "25": {
+        "cluster_id": 25,
+        "template": "\\\"Bạn có chắc chắn muốn thực hiện Tạo yêu cầu videocall Tiếp nhận {0} không? \\\"",
+        "count": 180,
+        "anomaly_level": 0
+    },
+    "272": {
+        "cluster_id": 272,
+        "template": "<*> Serial sim đã được sử dụng \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "70": {
+        "cluster_id": 70,
+        "template": "\\\"Không tìm thấy dữ liệu. vui lòng kiểm tra lại \\\"",
+        "count": 170,
+        "anomaly_level": 0
+    },
+    "63": {
+        "cluster_id": 63,
+        "template": "\\\"Bạn có chắc chắn muốn thực hiện Tạo yêu cầu videocall <*> <*> <*> <*> <*> không? \\\"",
+        "count": 27,
+        "anomaly_level": 0
+    },
+    "50": {
+        "cluster_id": 50,
+        "template": "\\\"Không tìm thấy thông tin <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 60,
+        "anomaly_level": 0
+    },
+    "7": {
+        "cluster_id": 7,
+        "template": "\\\"J1756 - User <*> kiểm tra thành công! \\\"",
+        "count": 134,
+        "anomaly_level": 0
+    },
+    "68": {
+        "cluster_id": 68,
+        "template": "\\\"Còn phải làm: {0} ngày \\\"",
+        "count": 692,
+        "anomaly_level": 0
+    },
+    "23": {
+        "cluster_id": 23,
+        "template": "\\\"User <*> \\\"",
+        "count": 115,
+        "anomaly_level": 0
+    },
+    "56": {
+        "cluster_id": 56,
+        "template": "\\\"Tên đăng nhập hoặc mật khẩu không <*> \\\"",
+        "count": 132,
+        "anomaly_level": 0
+    },
+    "61": {
+        "cluster_id": 61,
+        "template": "\\\"Sử dụng AI nâng cao-giá trị quyền cũ:{0} \\\"",
+        "count": 173,
+        "anomaly_level": 0
+    },
+    "5": {
+        "cluster_id": 5,
+        "template": "\\\"Không có kết quả trả về từ hệ thống <*> \\\"",
+        "count": 160,
+        "anomaly_level": 0
+    },
+    "220": {
+        "cluster_id": 220,
+        "template": "\\\"java.net.ConnectException: Connection timed out (Connection timed out) \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "95": {
+        "cluster_id": 95,
+        "template": "\\\"Thuê bao: \\\"",
+        "count": 28,
+        "anomaly_level": 0
+    },
+    "527": {
+        "cluster_id": 527,
+        "template": "\\\"J25604-Số giấy tờ <*> không đứng tên account FTTH nào để gộp nhóm \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "121": {
+        "cluster_id": 121,
+        "template": "<*> Không lấy được khe thời gian từ Product \\\"",
+        "count": 97,
+        "anomaly_level": 0
+    },
+    "22": {
+        "cluster_id": 22,
+        "template": "\\\"User có quyền sửa: \\\"",
+        "count": 45,
+        "anomaly_level": 0
+    },
+    "112": {
+        "cluster_id": 112,
+        "template": "\\\"Thay đổi thông tin hợp đồng thành công. \\\"",
+        "count": 63,
+        "anomaly_level": 0
+    },
+    "86": {
+        "cluster_id": 86,
+        "template": "\\\"Bạn có {0} cảnh báo giao chỉ tiêu. Click vào để xem chi tiết! \\\"",
+        "count": 277,
+        "anomaly_level": 0
+    },
+    "80": {
+        "cluster_id": 80,
+        "template": "\\\"Thực hiện <*> <*> thành <*> \\\"",
+        "count": 32,
+        "anomaly_level": 0
+    },
+    "126": {
+        "cluster_id": 126,
+        "template": "\\\"Hồ sơ sai \\\"",
+        "count": 60,
+        "anomaly_level": 0
+    },
+    "84": {
+        "cluster_id": 84,
+        "template": "\\\"Tham số truyền vào không hợp lệ! \\\"",
+        "count": 123,
+        "anomaly_level": 0
+    },
+    "57": {
+        "cluster_id": 57,
+        "template": "\\\"Bạn có chắc chắn muốn thực hiện Tạo yêu cầu videocall Tiếp nhận Đấu nối di động trả <*> không? \\\"",
+        "count": 122,
+        "anomaly_level": 0
+    },
+    "74": {
+        "cluster_id": 74,
+        "template": "\\\"Không có kết quả trả về từ hệ thống QLHS. Chức năng <*> 33] lý do <*> <*> loại khách hàng <*> dịch vụ <*> loại thuê bao <*> liên hệ đầu mối chính sách khai báo bổ sung. \\\"",
+        "count": 40,
+        "anomaly_level": 0
+    },
+    "195": {
+        "cluster_id": 195,
+        "template": "\\\"R4132493 - Ngày khách hàng hẹn: <*> chưa đúng định dạng. Vui lòng nhập đúng định dạng: dd/MM/yy. \\\"",
+        "count": 2,
+        "anomaly_level": 2
+    },
+    "143": {
+        "cluster_id": 143,
+        "template": "\\\"Đã có lỗi xảy ra vui lòng thử lại sau. Xin cảm ơn! Exception \\\"",
+        "count": 78,
+        "anomaly_level": 0
+    },
+    "59": {
+        "cluster_id": 59,
+        "template": "\\\"Đấu nối cố định mới \\\"",
+        "count": 55,
+        "anomaly_level": 0
+    },
+    "30": {
+        "cluster_id": 30,
+        "template": "\\\"Bắt buộc sử dụng NFC \\\"",
+        "count": 189,
+        "anomaly_level": 0
+    },
+    "100": {
+        "cluster_id": 100,
+        "template": "\\\"ERR_IM - <*> <*> <*> <*> <*> số \\\"",
+        "count": 67,
+        "anomaly_level": 0
+    },
+    "175": {
+        "cluster_id": 175,
+        "template": "\\\"Khách hàng đã có trên BCCS-Thực hiện luồng Nhận diện-Đối soát offline BCA khớp: Họ tên. Ngày sinh chỉ được lấy theo thông tin Nhận diện/thông tin AI. \\\"",
+        "count": 29,
+        "anomaly_level": 0
+    },
+    "107": {
+        "cluster_id": 107,
+        "template": "\\\"Chuyển nhượng \\\"",
+        "count": 29,
+        "anomaly_level": 0
+    },
+    "51": {
+        "cluster_id": 51,
+        "template": "\\\"Giấy tờ khách hàng chụp không đúng quy định. bạn vui lòng thực hiện lại nghiệp vụ! \\\"",
+        "count": 18,
+        "anomaly_level": 0
+    },
+    "13": {
+        "cluster_id": 13,
+        "template": "\\\"Tỷ lệ khớp ảnh <*> nhỏ hơn <*> Bạn phải có quyền đặc biệt mới có thể thực hiện tiếp ! \\\"",
+        "count": 60,
+        "anomaly_level": 0
+    },
+    "64": {
+        "cluster_id": 64,
+        "template": "<*> <*> <*> <*> <*> <*> <*> <*> <*> bạn vui lòng thực hiện lại nghiệp vụ! \\\"",
+        "count": 11,
+        "anomaly_level": 0
+    },
+    "108": {
+        "cluster_id": 108,
+        "template": "\\\"Đơn hàng tiếp nhận yêu cầu Đăng ký thông tin mã <*> đã được tạo thành công và chuyển tới NVQL để tiếp tục kiểm tra/phê duyệt. Bạn có thực hiện gọi videocall để xác thực? \\\"",
+        "count": 42,
+        "anomaly_level": 0
+    },
+    "132": {
+        "cluster_id": 132,
+        "template": "\\\"Không có kết quả nào được tìm thấy \\\"",
+        "count": 17,
+        "anomaly_level": 0
+    },
+    "90": {
+        "cluster_id": 90,
+        "template": "\\\"CSTBBC0005:[SALE2628] !!! Lỗi. Số dư tài khoản bankplus BCCS còn <*> VNĐ không đủ để thực hiện giao dịch <*> VNĐ \\\"",
+        "count": 18,
+        "anomaly_level": 0
+    },
+    "165": {
+        "cluster_id": 165,
+        "template": "\\\"R4073640 - Bạn có chắc chắn muốn Đổi sim? Thuê bao: %1$s. Số serial: %2$s. Lý do: %3$s! \\\"",
+        "count": 53,
+        "anomaly_level": 0
+    },
+    "265": {
+        "cluster_id": 265,
+        "template": "\\\"Mã <*> <*> \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "193": {
+        "cluster_id": 193,
+        "template": "<*> Tham số truyền vào không <*> <*> \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "120": {
+        "cluster_id": 120,
+        "template": "\\\"BCCS_PAYMENT:Không tìm thấy dữ liệu. vui lòng kiểm tra lại \\\"",
+        "count": 156,
+        "anomaly_level": 0
+    },
+    "273": {
+        "cluster_id": 273,
+        "template": "\\\"Bạn có chắc chắn muốn thực hiện Chuyển TS sang TT không? \\\"",
+        "count": 40,
+        "anomaly_level": 0
+    },
+    "101": {
+        "cluster_id": 101,
+        "template": "\\\"Nghiệp vụ không cho phép dùng ảnh đã có sẵn. Bạn vui lòng chụp ảnh chứng minh <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 14,
+        "anomaly_level": 0
+    },
+    "131": {
+        "cluster_id": 131,
+        "template": "\\\"Không chọn <*> <*> <*> \\\"",
+        "count": 23,
+        "anomaly_level": 0
+    },
+    "203": {
+        "cluster_id": 203,
+        "template": "\\\"Số giấy tờ hoặc isdn không đúng. \\\"",
+        "count": 21,
+        "anomaly_level": 0
+    },
+    "35": {
+        "cluster_id": 35,
+        "template": "<*> <*> <*> <*> <*> Vui lòng thử lại! \\\"",
+        "count": 105,
+        "anomaly_level": 0
+    },
+    "209": {
+        "cluster_id": 209,
+        "template": "\\\"Không nhận diện được ảnh chứng minh thư nhân dân. \\\"",
+        "count": 25,
+        "anomaly_level": 0
+    },
+    "113": {
+        "cluster_id": 113,
+        "template": "\\\"Không tìm thấy thông tin thuê bao hoặc thuê bao đã bị hủy \\\"",
+        "count": 16,
+        "anomaly_level": 0
+    },
+    "181": {
+        "cluster_id": 181,
+        "template": "\\\"Bạn có quyền đăng ký thông tin nếu tỷ lệ nhận diện chân dung dưới {0}%. \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "96": {
+        "cluster_id": 96,
+        "template": "<*> Thuê bao thực hiện đổi khuyến mại thuộc nhóm Combo cứng. vui lòng tích chọn tất cả các thuê bao thuộc nhóm để thực hiện đổi khuyến mại. \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "69": {
+        "cluster_id": 69,
+        "template": "\\\"Bạn có chắc chắn muốn <*> <*> <*> <*> \\\"",
+        "count": 55,
+        "anomaly_level": 0
+    },
+    "38": {
+        "cluster_id": 38,
+        "template": "\\\"Bạn có chắc chắn muốn {0}? \\\"",
+        "count": 33,
+        "anomaly_level": 0
+    },
+    "29": {
+        "cluster_id": 29,
+        "template": "\\\"Bán đứt \\\"",
+        "count": 87,
+        "anomaly_level": 0
+    },
+    "66": {
+        "cluster_id": 66,
+        "template": "\\\"QLHS không có Hồ sơ cũ của thuê bao {0}. \\\"",
+        "count": 18,
+        "anomaly_level": 0
+    },
+    "151": {
+        "cluster_id": 151,
+        "template": "<*> Phân tích lỗi từ SOCV2 thành công . thuê bao không có lỗi \\\"",
+        "count": 39,
+        "anomaly_level": 0
+    },
+    "83": {
+        "cluster_id": 83,
+        "template": "\\\"Chuẩn hóa/Tìm kiếm không chính chủ \\\"",
+        "count": 49,
+        "anomaly_level": 0
+    },
+    "370": {
+        "cluster_id": 370,
+        "template": "\\\"Mã OTP bạn nhập vào không đúng hoặc hết hạn. Bạn vui lòng nhấn gửi lại mã OTP. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "147": {
+        "cluster_id": 147,
+        "template": "\\\"Bạn có chắc chắn muốn Thay đổi TTKH? \\\"",
+        "count": 16,
+        "anomaly_level": 0
+    },
+    "388": {
+        "cluster_id": 388,
+        "template": "\\\"Không tìm thấy <*> <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "62": {
+        "cluster_id": 62,
+        "template": "\\\"Nghiệp vụ không cho phép dùng ảnh đã có sẵn. Bạn vui lòng chụp ảnh chân dung khách hàng đúng quy định để thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "249": {
+        "cluster_id": 249,
+        "template": "\\\"Không tìm thấy khách hàng có thông tin {0} từ hệ thống BCCS_SALE \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "199": {
+        "cluster_id": 199,
+        "template": "\\\"Bạn có chắc chắn muốn <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 11,
+        "anomaly_level": 0
+    },
+    "24": {
+        "cluster_id": 24,
+        "template": "\\\"Chua cau hinh ly do tac dong \\\"",
+        "count": 142,
+        "anomaly_level": 0
+    },
+    "190": {
+        "cluster_id": 190,
+        "template": "<*> - Không tìm thấy thuê bao có thông tin KH phù hợp trên hệ thống. vui lòng chuẩn hóa thông tin thuê bao trước khi thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 21,
+        "anomaly_level": 0
+    },
+    "81": {
+        "cluster_id": 81,
+        "template": "\\\"Mã captcha hết hạn. Vui lòng thử lại! \\\"",
+        "count": 23,
+        "anomaly_level": 0
+    },
+    "647": {
+        "cluster_id": 647,
+        "template": "\\\"Khong co thong tin \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "103": {
+        "cluster_id": 103,
+        "template": "<*> có chắc chắn muốn Chuyển TT sang TS? \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "71": {
+        "cluster_id": 71,
+        "template": "\\\"Đơn hàng tiếp nhận yêu cầu Đấu nối di động trả <*> mã <*> đã được tạo thành công và chuyển tới NVQL để tiếp tục kiểm tra/phê duyệt. Bạn có thực hiện gọi videocall để xác thực? \\\"",
+        "count": 66,
+        "anomaly_level": 0
+    },
+    "362": {
+        "cluster_id": 362,
+        "template": "\\\"VDFLST007:Nhân viên chưa được khai báo công nợ \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "514": {
+        "cluster_id": 514,
+        "template": "\\\"Thực hiện thất bại do thuê bao có Arpu > <*> Vui lòng chọn lý do khác \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "106": {
+        "cluster_id": 106,
+        "template": "\\\"[IM1832]Nhân viên <*> đã giữ số <*> trước đó \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "437": {
+        "cluster_id": 437,
+        "template": "\\\"R4187092 - <*> <*> <*> <*> <*> không khớp với Dữ liệu Quốc gia (Tỷ lệ khớp: <*> Tỷ lệ tối thiểu <*> vui lòng thực hiện lại bước nhận diện! \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "204": {
+        "cluster_id": 204,
+        "template": "<*> Số thuê bao <*> đang được giữ bởi nhân viên khác. bạn vui lòng chọn số thuê bao khác để đấu nối \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "277": {
+        "cluster_id": 277,
+        "template": "\\\"Bạn phải chụp ảnh chứng minh thư mặt <*> | <*> \\\"",
+        "count": 11,
+        "anomaly_level": 0
+    },
+    "97": {
+        "cluster_id": 97,
+        "template": "\\\"người bảo hộ \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "125": {
+        "cluster_id": 125,
+        "template": "\\\"Bạn có chắc chắn muốn thực hiện <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 64,
+        "anomaly_level": 0
+    },
+    "18": {
+        "cluster_id": 18,
+        "template": "\\\"Node triển khai có khoảng cách là {0}m. vượt quá độ dài dây thuê bao cho phép triển khai theo quy định là {1}m. Yêu cầu chọn Node khác để đấu nối! \\\"",
+        "count": 40,
+        "anomaly_level": 0
+    },
+    "82": {
+        "cluster_id": 82,
+        "template": "\\\"Thông tin không khớp: \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "41": {
+        "cluster_id": 41,
+        "template": "<*> - Khách hàng đã có trên BCCS-Thực hiện luồng Nhận diện-Đối soát offline BCA không khớp-User không có quyền sửa thông tin: Họ tên. Ngày sinh. Ngày cấp chỉ được lấy theo thông tin Nhận diện/thông tin AI. \\\"",
+        "count": 50,
+        "anomaly_level": 0
+    },
+    "94": {
+        "cluster_id": 94,
+        "template": "\\\"Giao lại \\\"",
+        "count": 24,
+        "anomaly_level": 0
+    },
+    "502": {
+        "cluster_id": 502,
+        "template": "\\\". tỷ lệ khớp chân dung chứng từ cũ: \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "483": {
+        "cluster_id": 483,
+        "template": "\\\"Thuê bao thỏa mãn tự động thu hồi. user hoàn thiện thông tin để đẩy số và đấu nối cho KH! \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "757": {
+        "cluster_id": 757,
+        "template": "\\\"[SALE2299] Hạ tầng (kết cuối) triển khai mới có thông tin vendor: <*> khác với thông tin vendor của thiết bị ONT. \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "519": {
+        "cluster_id": 519,
+        "template": "\\\"[IM1830]Số thuê bao đang không ở trạng thái mới hoặc ngưng sử dụng \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "520": {
+        "cluster_id": 520,
+        "template": "\\\"Bạn có chắc chắn muốn <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 10,
+        "anomaly_level": 0
+    },
+    "164": {
+        "cluster_id": 164,
+        "template": "\\\"BCCS_SALE:Ngày hết hạn phải lớn hơn ngày hiện tại \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "77": {
+        "cluster_id": 77,
+        "template": "\\\"Hoàn thành \\\"",
+        "count": 23,
+        "anomaly_level": 0
+    },
+    "55": {
+        "cluster_id": 55,
+        "template": "<*> Phân tích lỗi từ SOCV2 thành công nhưng chưa map nguồn với loại phản ánh \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "231": {
+        "cluster_id": 231,
+        "template": "<*> ảnh khách hàng đang thực hiện được gán với số giấy tờ khác trên hệ thống. Vui lòng xác nhận thông tin các số thuê bao KH đã sử dụng. Nếu KH thay đổi số giấy tờ. bạn vui lòng hướng dẫn KH ra cửa hàng trực tiếp để được hỗ trợ! \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "40": {
+        "cluster_id": 40,
+        "template": "\\\"Gửi mã OTP đến số điện thoại <*> thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. Để lần đăng nhập tiếp theo không phải nhập OTP. bạn vui lòng tích vào check box Lưu thiết bị với user đăng nhập. \\\"",
+        "count": 28,
+        "anomaly_level": 0
+    },
+    "150": {
+        "cluster_id": 150,
+        "template": "\\\"BCCS_SALE:Thuê bao thực hiện đổi khuyến mại thuộc nhóm Combo cứng. vui lòng tích chọn tất cả các thuê bao thuộc nhóm để thực hiện đổi khuyến mại. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "218": {
+        "cluster_id": 218,
+        "template": "<*> <*> con <*> VND chua duyet nop tien. trong do <*> VND tien thanh toan cuoc. <*> VND tien ban hang; tong so tien cua giao dich ban dang thuc hien <*> han muc cong no <*> \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "735": {
+        "cluster_id": 735,
+        "template": "\\\"[BOC]-Không tìm thấy dữ liệu cấu hình. vui lòng kiểm tra lại! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "145": {
+        "cluster_id": 145,
+        "template": "<*> <*> có kết quả trả về từ hệ thống <*> \\\"",
+        "count": 48,
+        "anomaly_level": 0
+    },
+    "397": {
+        "cluster_id": 397,
+        "template": "<*> Serial SIM mới không được trùng serial SIM Cũ \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "153": {
+        "cluster_id": 153,
+        "template": "<*> Tham số truyền vào không đủ <*> <*> <*> \\\"",
+        "count": 20,
+        "anomaly_level": 0
+    },
+    "216": {
+        "cluster_id": 216,
+        "template": "\\\"Tài khoản không đủ để thực hiện giao dịch: Số dư tài khoản <*> tiền trừ tài khoản <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "492": {
+        "cluster_id": 492,
+        "template": "\\\"J38373-Tên khách hàng cập nhật không trùng khớp với dữ liệu trích xuất từ CCCD gắn chip. vui lòng kiểm tra lại! \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "343": {
+        "cluster_id": 343,
+        "template": "\\\"Vui lòng nhập thông tin tìm kiếm theo số thuê bao hoặc mã phản ánh! \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "262": {
+        "cluster_id": 262,
+        "template": "\\\"Dữ liệu đầu vào không hợp lệ. có thể chứa ký tự đặc biệt vui lòng nhập lại! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "109": {
+        "cluster_id": 109,
+        "template": "<*> Số thuê bao <*> đang hoạt động. vui lòng chọn số khác. \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "545": {
+        "cluster_id": 545,
+        "template": "<*> <*> <*> vào không hợp <*> \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "967": {
+        "cluster_id": 967,
+        "template": "\\\"Tạo yêu cầu cấp lại số thành công. <*> Vui lòng hẹn Khách hàng đấu nối sau khi số được duyệt. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "666": {
+        "cluster_id": 666,
+        "template": "\\\"Khách hàng đang sử dụng dịch vụ Home Camera <*> Yêu cầu vào chức năng thêm Camera để thực hiện \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "33": {
+        "cluster_id": 33,
+        "template": "\\\"Nghiệp vụ không cho phép dùng ảnh đã có sẵn. Bạn vui lòng chụp ảnh chứng minh thư khách hàng đúng quy định để thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 20,
+        "anomaly_level": 0
+    },
+    "88": {
+        "cluster_id": 88,
+        "template": "\\\"Thành <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "663": {
+        "cluster_id": 663,
+        "template": "\\\"Chữ ký không hợp lệ. có thể do chữ ký quá bé. vui lòng kiểm tra lại! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "267": {
+        "cluster_id": 267,
+        "template": "\\\"Bạn phải chụp ảnh chứng minh thư mặt <*> \\\"",
+        "count": 28,
+        "anomaly_level": 0
+    },
+    "127": {
+        "cluster_id": 127,
+        "template": "\\\"Tiếp nhận mới \\\"",
+        "count": 26,
+        "anomaly_level": 0
+    },
+    "306": {
+        "cluster_id": 306,
+        "template": "<*> lỗi xảy ra khi giao tiếp <*> <*> <*> <*> \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "124": {
+        "cluster_id": 124,
+        "template": "\\\"TNYC thay đổi gói cước cho thuê bao <*> dịch vụ F: gói cước <*> --> <*> hiệu lực <*> Sinh công việc <*> thiết bị thành công \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "314": {
+        "cluster_id": 314,
+        "template": "\\\"Thuê bao <*> còn công việc chưa hoàn thành. \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "693": {
+        "cluster_id": 693,
+        "template": "\\\"Danh sách tham số truyền vào cho hàm <*> bắt buộc nhập \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "53": {
+        "cluster_id": 53,
+        "template": "\\\"BCCS_SALE <*> thay đổi gói cước cho thuê bao <*> dịch vụ F: gói cước <*> --> <*> hiệu lực <*> Sinh công việc <*> thiết bị thành công \\\"",
+        "count": 12,
+        "anomaly_level": 0
+    },
+    "507": {
+        "cluster_id": 507,
+        "template": "<*> Thuê bao <*> tích không chính chủ. vui lòng nhập thuê bao chính chủ \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "618": {
+        "cluster_id": 618,
+        "template": "\\\"Chuyển đổi khuyến mại thành công. \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "351": {
+        "cluster_id": 351,
+        "template": "\\\"Bạn không có quyền <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "158": {
+        "cluster_id": 158,
+        "template": "<*> Không tìm thấy <*> <*> \\\"",
+        "count": 16,
+        "anomaly_level": 0
+    },
+    "491": {
+        "cluster_id": 491,
+        "template": "\\\"ORDER_SYSTEM:CFR00007:Nhân viên đang nhận việc khác có id là <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "381": {
+        "cluster_id": 381,
+        "template": "\\\"Đổi gói cước thuê bao <*> từ gói cước <*> sang gói cước <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "412": {
+        "cluster_id": 412,
+        "template": "\\\"BCCS_SALE <*> gói cước thuê bao <*> từ gói cước <*> sang gói cước <*> \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "304": {
+        "cluster_id": 304,
+        "template": "\\\"Mã OTP không hợp lệ \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "270": {
+        "cluster_id": 270,
+        "template": "\\\"Bạn có chắc chắn muốn <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "561": {
+        "cluster_id": 561,
+        "template": "\\\"Sim KH chưa kích hoạt. yêu cầu KH cung cấp phôi sim gốc để kiểm tra trên hệ thống đúng với serial sim đang gán với TB mới hỗ trợ đổi sim. Lưu ảnh phôi sim cùng yêu cầu! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "177": {
+        "cluster_id": 177,
+        "template": "\\\"R4080153 - Thông tin KH không khớp với Dữ liệu Dân cư quốc gia do Bộ Công an quản lý. Khách hàng vui lòng cung cấp thêm thông tin để Viettel kiểm tra và hỗ trợ. Nghiệp vụ sẽ được thực hiện tiếp sau khi TTKH được xác nhận chính xác! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "32": {
+        "cluster_id": 32,
+        "template": "\\\"R4073640 - Bạn có chắc chắn muốn Tạo yêu cầu Đổi sim? Thuê bao: %1$s. Số serial: %2$s. Lý do: %3$s. Nếu Bạn không chọn “Đổi sim có gọi xác minh Khách Hàng” (Dùng BOT tự động gọi tới KH). thì bạn phải chủ động gọi vào thuê bao đang đổi sim để kiểm tra lại nhu cầu đổi sim của khách hàng. \\\"",
+        "count": 25,
+        "anomaly_level": 0
+    },
+    "105": {
+        "cluster_id": 105,
+        "template": "\\\"Đang xử lý \\\"",
+        "count": 24,
+        "anomaly_level": 0
+    },
+    "508": {
+        "cluster_id": 508,
+        "template": "\\\"Không nhận diện được Số giấy tờ khách hàng. bạn vui lòng thực hiện lại nghiệp vụ! \\\"",
+        "count": 21,
+        "anomaly_level": 0
+    },
+    "406": {
+        "cluster_id": 406,
+        "template": "\\\"Trường hợp KH đang sử dụng các giấy tờ cá nhân khác Thẻ căn cước. vui lòng Cập nhật chính chủ sang CCCD có gắn chip trước khi thực hiện nghiệp vụ và bắt buộc sử dụng điện thoại có tính năng NFC! \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "333": {
+        "cluster_id": 333,
+        "template": "<*> chỉ thực hiện nghiệp vụ với CCCD gắn chip qua luồng xác thực NFC. Trường hợp KH đang sử dụng các giấy tờ cá nhân khác Thẻ căn cước. vui lòng Cập nhật chính chủ sang CCCD có gắn chip trước khi thực hiện nghiệp vụ và bắt buộc sử dụng điện thoại có tính năng NFC! \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "155": {
+        "cluster_id": 155,
+        "template": "<*> tìm thấy thông tin thuê bao hoặc thuê bao đã bị hủy \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "223": {
+        "cluster_id": 223,
+        "template": "\\\"Tên khách hàng \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "480": {
+        "cluster_id": 480,
+        "template": "\\\"R4187092 - Thông tin Nhận diện được không khớp với Dữ liệu Quốc gia (Tỷ lệ khớp: 66.0%. Tỷ lệ tối thiểu 90.0%). vui lòng thực hiện lại bước nhận diện! Thông tin không khớp: Tên khách hàng ( AI: <*> <*> | <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "318": {
+        "cluster_id": 318,
+        "template": "\\\"Thông tin so sánh: <*> <*> {0}. <*> <*> {1} \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "213": {
+        "cluster_id": 213,
+        "template": "\\\"Hệ thống IM trả về không có thông tin hàng hóa theo Loại hình bán hàng-Chương trình bán hàng này. bạn vui lòng kiểm tra lại hệ thống IM. User <*> \\\"",
+        "count": 14,
+        "anomaly_level": 0
+    },
+    "185": {
+        "cluster_id": 185,
+        "template": "\\\"User NVQL: {0}. ngày {1}. nếu Lộ trình vừa được phê duyệt: Vui lòng đợi sau 02h và thực hiện lại. Chi tiết liên hệ đầu mối hệ thống BOC. \\\"",
+        "count": 9,
+        "anomaly_level": 0
+    },
+    "211": {
+        "cluster_id": 211,
+        "template": "\\\"Mã đối tượng objectCode không tồn tại. \\\"",
+        "count": 16,
+        "anomaly_level": 0
+    },
+    "187": {
+        "cluster_id": 187,
+        "template": "<*> tìm thấy công việc <*> <*> <*> <*> <*> \\\"",
+        "count": 11,
+        "anomaly_level": 0
+    },
+    "414": {
+        "cluster_id": 414,
+        "template": "<*> thống IM trả về không có thông tin hàng hóa theo Loại hình bán hàng-Chương trình bán hàng này. bạn vui lòng kiểm tra lại hệ thống IM. User <*> \\\"",
+        "count": 10,
+        "anomaly_level": 0
+    },
+    "460": {
+        "cluster_id": 460,
+        "template": "\\\"BCCS_SALE:[SALE1104] Lỗi trả về từ hệ thống MSCN:Số <*> không có số thường xuyên liên lạc là: <*> <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "332": {
+        "cluster_id": 332,
+        "template": "\\\"J5535- Liên hệ đầu mối nghiệp vụ Bán đúng đối tượng để khai báo bổ sung nếu CTBH {0} yêu cầu bắt buộc hồ sơ. Nếu không yêu cầu. user đóng thông báo này và thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 11,
+        "anomaly_level": 0
+    },
+    "299": {
+        "cluster_id": 299,
+        "template": "<*> - Bạn không có quyền thay đổi <*> giấy tờ tại màn hình nghiệp vụ này! \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "188": {
+        "cluster_id": 188,
+        "template": "\\\"Nghiệp vụ cho phép Cập nhật chính chủ/Chuyển nhượng trả trước - bạn đã thực hiện đúng nghiệp vụ? Liên hệ đầu mối quản trị hệ thống để kiểm tra luồng thực hiện! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "482": {
+        "cluster_id": 482,
+        "template": "\\\"Thực hiện tạo yêu cầu Cập nhật giấy tờ thuê bao <*> thành công. vui lòng kiểm tra trạng thái yêu cầu <*> trên hệ thống BCCS_ORDER hoặc chức năng Bán hàng đa kênh trên MBCCS. \\\"",
+        "count": 12,
+        "anomaly_level": 0
+    },
+    "243": {
+        "cluster_id": 243,
+        "template": "\\\"Tham số Địa bàn truyền vào không hợp lệ! \\\"",
+        "count": 10,
+        "anomaly_level": 0
+    },
+    "241": {
+        "cluster_id": 241,
+        "template": "\\\"Account đang bị khóa do mật khẩu đã hết hạn. Bạn cần thay đổi mật khẩu để kích hoạt lại account. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "865": {
+        "cluster_id": 865,
+        "template": "\\\"Vui lòng hẹn Khách hàng đấu nối sau khi số được duyệt. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "156": {
+        "cluster_id": 156,
+        "template": "\\\"Không nhận diện được ảnh chứng minh thư nhân dân. | <*> \\\"",
+        "count": 12,
+        "anomaly_level": 0
+    },
+    "229": {
+        "cluster_id": 229,
+        "template": "\\\"Đổi <*> <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "329": {
+        "cluster_id": 329,
+        "template": "\\\"BCCS_SALE <*> gói cước thuê bao <*> từ gói cước <*> sang gói cước <*> Thay đổi khuyến mại thành công từ <*> sang <*> Thay đổi khuyến mại thành công từ <*> sang <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "474": {
+        "cluster_id": 474,
+        "template": "\\\"Họ tên và ngày sinh nhận diện được không khớp với thông tin khách hàng trên hệ thống! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "363": {
+        "cluster_id": 363,
+        "template": "\\\"Bạn còn 2 thiết bị trong kho quá 10 ngày kể từ thời điểm nhập hàng chưa xuất trả cấp trên hoặc cấp trên chưa nhập hàng. Danh sách serial - mã hàng (ngày nhập kho) <*> ( <*> <*> ( <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "470": {
+        "cluster_id": 470,
+        "template": "\\\"R4110775 – Nghiệp vụ không hỗ trợ thực hiện kèm Voucher. bạn vui lòng bỏ qua bước chọn này! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "860": {
+        "cluster_id": 860,
+        "template": "\\\"Tài khoản của bạn đang bị tạm khóa do nhập sai mật khẩu quá số lần cho phép! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "166": {
+        "cluster_id": 166,
+        "template": "\\\"Thời gian thực hiện quá lâu. bạn vui lòng trở về bước nhận diện thông tin khách hàng và thực hiện lại nghiệp vụ! \\\"",
+        "count": 10,
+        "anomaly_level": 0
+    },
+    "645": {
+        "cluster_id": 645,
+        "template": "\\\"updateRequestBlockSubForTerminate success. orderId = <*> \\\"",
+        "count": 13,
+        "anomaly_level": 2
+    },
+    "575": {
+        "cluster_id": 575,
+        "template": "\\\"Không tồn tại yêu cầu với OrderId \\\"",
+        "count": 3,
+        "anomaly_level": 3
+    },
+    "1324": {
+        "cluster_id": 1324,
+        "template": "\\\"Bạn phải ở vị trí điểm bán khi chăm sóc kênh! Trường hợp điểm bán mới cập nhật tọa độ vui lòng đồng độ lại dữ liệu : Khác -> Cài đặt cá nhân -> Thiết lập hệ thống -> Đồng bộ dữ liệu. \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "256": {
+        "cluster_id": 256,
+        "template": "\\\"BCCS_SALE:[SALE1104] Lỗi trả về từ hệ thống MSCN:Số <*> không có số thường xuyên liên lạc là: <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "505": {
+        "cluster_id": 505,
+        "template": "\\\"Loi nghiep vu bat buoc chon Ngay sinh truoc khi chon Doi Tuong \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "365": {
+        "cluster_id": 365,
+        "template": "\\\"Không có kết quả trả về từ hệ thống BCCS_SALE ID_NO: <*> <*> <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "251": {
+        "cluster_id": 251,
+        "template": "\\\"Không có kết quả trả về từ hệ thống QLHS. J5535- Liên hệ đầu mối nghiệp vụ Bán đúng đối tượng để khai báo bổ sung nếu CTBH <*> yêu cầu bắt buộc hồ sơ. Nếu không yêu cầu. user đóng thông báo này và thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 10,
+        "anomaly_level": 0
+    },
+    "278": {
+        "cluster_id": 278,
+        "template": "\\\"Đơn hàng <*> đang không ở trạng thái cho phép Hủy/Gọi videocall. vui lòng kiểm tra lại trên hệ thống Order. \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "469": {
+        "cluster_id": 469,
+        "template": "\\\"Không tìm thấy thông tin nhân viên trên hệ thống Product. có thể do tên user của bạn chứa khoảng trắng. vui lòng kiểm tra lại: “{0}” \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "776": {
+        "cluster_id": 776,
+        "template": "\\\"HS chua kiem tra khong the sua sai \\\"",
+        "count": 4,
+        "anomaly_level": 1
+    },
+    "232": {
+        "cluster_id": 232,
+        "template": "\\\"Thuê bao <*> <*> <*> <*> <*> <*> chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "394": {
+        "cluster_id": 394,
+        "template": "\\\"BCCS_SALE <*> bao còn yêu cầu: <*> <*> <*> chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "172": {
+        "cluster_id": 172,
+        "template": "<*> captcha hết hạn. Vui lòng thử lại! \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "139": {
+        "cluster_id": 139,
+        "template": "\\\"Tham số {0} truyền vào không hợp lệ! \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "142": {
+        "cluster_id": 142,
+        "template": "\\\"ORDER_SYSTEM:CHPC00003:Thời gian hẹn vượt quá khoảng quy định <*> giờ). \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "184": {
+        "cluster_id": 184,
+        "template": "\\\"java.net.SocketException: Connection reset \\\"",
+        "count": 37,
+        "anomaly_level": 0
+    },
+    "60": {
+        "cluster_id": 60,
+        "template": "\\\"BOC_2: Không tìm thấy dữ liệu. vui lòng kiểm tra lại User NVQL: <*> ngày <*> <*> nếu Lộ trình vừa được phê duyệt: Vui lòng đợi sau 02h và thực hiện lại. Chi tiết liên hệ đầu mối hệ thống BOC. \\\"",
+        "count": 8,
+        "anomaly_level": 0
+    },
+    "598": {
+        "cluster_id": 598,
+        "template": "\\\"Chuyển nhượng hợp đồng bắt buộc nhập thông tin Số giấy tờ khách hàng chuyển nhượng! \\\"",
+        "count": 3,
+        "anomaly_level": 3
+    },
+    "401": {
+        "cluster_id": 401,
+        "template": "<*> Địa chỉ phải có đủ <*> \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "138": {
+        "cluster_id": 138,
+        "template": "\\\"Gửi mã OTP đến số điện thoại <*> thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. \\\"",
+        "count": 13,
+        "anomaly_level": 0
+    },
+    "302": {
+        "cluster_id": 302,
+        "template": "\\\"thực hiện NFC \\\"",
+        "count": 12,
+        "anomaly_level": 0
+    },
+    "467": {
+        "cluster_id": 467,
+        "template": "\\\"[SALE37] Số điện thoại phải là số \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "615": {
+        "cluster_id": 615,
+        "template": "\\\"Có lỗi xảy ra trong quá trình xử lý. vui lòng kiểm tra lại! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "280": {
+        "cluster_id": 280,
+        "template": "\\\"[BCCS_IM] SSSI102100019 - Số thuê bao <*> đã tham gia chương trình mua hàng. Mã CT bán hàng MYKID_CBNV \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "75": {
+        "cluster_id": 75,
+        "template": "\\\"checkProfileByActionAndReason sucess \\\"",
+        "count": 30,
+        "anomaly_level": 0
+    },
+    "279": {
+        "cluster_id": 279,
+        "template": "\\\"BCCS_SALE:[SALE1108] Lỗi trả về từ hệ thống MSCN: Lỗi hệ thống. Vui lòng thử lại. \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "178": {
+        "cluster_id": 178,
+        "template": "\\\"Theo CV6023/VTT-ĐH. thiết bị: <*> IMEI: <*> tên người dùng: <*> đã bị xoá vào ngày <*> không thể đăng nhập được. Vui lòng sử dụng thiết bị khác. \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "238": {
+        "cluster_id": 238,
+        "template": "<*> mã OTP đến số điện thoại <*> thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. Để lần đăng nhập tiếp theo không phải nhập OTP. bạn vui lòng tích vào check box Lưu thiết bị với user đăng nhập. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "129": {
+        "cluster_id": 129,
+        "template": "\\\"R4155414 – Không có Danh sách Lịch sử tác động tương ứng thông tin tìm kiếm! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "857": {
+        "cluster_id": 857,
+        "template": "\\\"CSTBBC0003:[SALE2626] !!! Lỗi. Không tìm thấy thông tin tài khoản bankplus BCCS của <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "466": {
+        "cluster_id": 466,
+        "template": "<*> không tồn tại hoặc không có hiệu lực \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "455": {
+        "cluster_id": 455,
+        "template": "\\\"[BCCS_IM] 102 - [IM980] Vượt quá hạn mức kho nhận hàng tổng giá trị vượt là <*> Thực hiện nạp tiền vào tài khoản bankplus BCCS hoặc gán hạn mức kho cho kênh. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "438": {
+        "cluster_id": 438,
+        "template": "\\\"R4187092 - Thông tin Nhận diện được không khớp với Dữ liệu Quốc gia (Tỷ lệ khớp: 66.0%. Tỷ lệ tối thiểu 90.0%). vui lòng thực hiện lại bước nhận diện! Thông tin không khớp: Tên khách hàng ( AI: <*> <*> <*> | <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1176": {
+        "cluster_id": 1176,
+        "template": "<*> Thời gian thực hiện quá lâu. bạn vui lòng trở về bước nhận diện thông tin khách hàng và thực hiện lại nghiệp vụ! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "134": {
+        "cluster_id": 134,
+        "template": "\\\"Không tìm thấy thông tin <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "442": {
+        "cluster_id": 442,
+        "template": "\\\"Khách hàng không có dữ liệu eKYC. Tỉ lệ khớp ảnh trực tiếp <*> và khớp ảnh so với hồ sơ cũ <*> nhỏ hơn <*> Không được phép thực hiện tiếp nghiệp vụ. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "116": {
+        "cluster_id": 116,
+        "template": "\\\"Yêu cầu đề xuất lưu thiết bị của bạn chưa được xử lý. Vui lòng liên hệ quản lý. {0} \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "481": {
+        "cluster_id": 481,
+        "template": "\\\"Thời gian tạo yêu cầu: \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "443": {
+        "cluster_id": 443,
+        "template": "\\\"Loại giấy tờ bằng lái xe không được phép thực hiện. bạn vui lòng thực hiện lại nghiệp vụ với loại giấy tờ cho phép! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "248": {
+        "cluster_id": 248,
+        "template": "\\\"Không nhận diện được Số giấy tờ khách hàng. bạn vui lòng thực hiện lại nghiệp vụ! | <*> \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "260": {
+        "cluster_id": 260,
+        "template": "\\\"Đấu nối thuê bao \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "233": {
+        "cluster_id": 233,
+        "template": "\\\"R4007866 - Cập nhật không thành công. Lý do: tần suất chăm sóc kênh bán < <*> phút/lần chăm sóc kênh bán \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "214": {
+        "cluster_id": 214,
+        "template": "\\\"Không tìm thấy thông tin mã kết cuối trên hệ thống NIMS. Liên hệ đầu mối NIMS để check lại mã kết cuối: <*> \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "235": {
+        "cluster_id": 235,
+        "template": "\\\"BCCS_PRODUCT:Mã địa bàn <*> không tồn tại hoặc không hoạt động \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "633": {
+        "cluster_id": 633,
+        "template": "\\\"[BCCS_IM] EU103100017 - Không nhập đủ số lượng serial mặt hàng <*> <*> <*> <*> (Số lượng cần <*> số lượng đã nhập 0) \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "459": {
+        "cluster_id": 459,
+        "template": "\\\"Yêu cầu <*> đã có một đề xuất hủy ở trạng thái chờ phê duyệt. không được phép đề xuất hủy. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "593": {
+        "cluster_id": 593,
+        "template": "\\\"He thong VSA: <*> <*> <*> <*> không đúng. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "605": {
+        "cluster_id": 605,
+        "template": "<*> tìm thấy mặt hàng Sim có serial <*> loại mặt hàng 4 \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "782": {
+        "cluster_id": 782,
+        "template": "<*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> mã OTP đến số điện thoại <*> thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "58": {
+        "cluster_id": 58,
+        "template": "\\\"Mã OTP bạn nhập vào không đúng. Vui lòng kiểm tra lại. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "360": {
+        "cluster_id": 360,
+        "template": "<*> tại đơn hàng tương tự chưa hoàn thành với mã <*> Vui lòng xử lý đơn hàng này trước khi tạo mới một đơn hàng khác. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "352": {
+        "cluster_id": 352,
+        "template": "\\\"[SALE268] Không tìm thấy kết quả thỏa mãn điều kiện tìm kiếm. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "43": {
+        "cluster_id": 43,
+        "template": "<*> - Bạn không có quyền thay đổi Ngày sinh khách hàng tại màn hình nghiệp vụ này! \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "325": {
+        "cluster_id": 325,
+        "template": "\\\"Cước đóng trước mới \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "110": {
+        "cluster_id": 110,
+        "template": "\\\"Tìm kiếm danh sách <*> <*> thành công. \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "450": {
+        "cluster_id": 450,
+        "template": "\\\"Khách hàng cũ nhưng không có dữ liệu eKYC và hồ sơ cũ trên QLHS lỗi/không đạt tỷ lệ: \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "501": {
+        "cluster_id": 501,
+        "template": "\\\"Không tìm thấy chữ ký điện tử nhân viên đề nghị bổ sung chữ ký điện tử. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "149": {
+        "cluster_id": 149,
+        "template": "\\\"ORDER_SYSTEM:TBPMA00003:Đơn hàng không ở trạng thái chờ quản lý phê duyệt \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "1344": {
+        "cluster_id": 1344,
+        "template": "\\\"BCCS_SALE:Thuê bao còn yêu cầu: <*> <*> <*> <*> <*> <*> chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "239": {
+        "cluster_id": 239,
+        "template": "\\\"Bạn không thể thực hiện tiếp nghiệp vụ do còn {0} hồ sơ tồn chưa đẩy lên hệ thống. Danh sách {1} account: {2}Vui lòng đẩy lại tất cả hồ sơ tại nghiệp vụ KHÁCH HÀNG/SAU BÁN CỐ ĐỊNH/QUẢN LÝ HỒ SƠ TỒN và thử lại! \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "516": {
+        "cluster_id": 516,
+        "template": "<*> ngày 15/04/2021. thuê bao đã được tác động Đấu nối thuê bao/Đăng ký thông tin/Cập nhật thông tin KH/Chuyển nhượng KH qua luồng nhận diện AI. bạn không được cập nhật chính chủ \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "493": {
+        "cluster_id": 493,
+        "template": "<*> Thuê bao đang bị chặn <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "268": {
+        "cluster_id": 268,
+        "template": "\\\"Mỗi User chỉ được đăng nhập trên 2 thiết bị. User đã đăng nhập trên thiết bị <*> <*> . Bạn có muốn lập đề nghị xóa thiết bị đang lưu để đăng nhập trên thiết bị mới? \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "287": {
+        "cluster_id": 287,
+        "template": "\\\"Không có kết quả trả về từ hệ thống QLHS. Chức năng <*> lý do <*> loại khách hàng <*> dịch vụ F loại thuê bao Fiber <*> liên hệ đầu mối chính sách khai báo bổ sung. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "180": {
+        "cluster_id": 180,
+        "template": "\\\"BCCS_SALE:Thuê bao đang nợ cước trên hệ thống Airtime. số tiền nợ cước <*> Hãy thanh toán để thực hiện nghiệp vụ \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "130": {
+        "cluster_id": 130,
+        "template": "\\\"Update success \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "727": {
+        "cluster_id": 727,
+        "template": "\\\"Bạn cần thay đổi mật khẩu để có thể đăng nhập! \\\"",
+        "count": 2,
+        "anomaly_level": 2
+    },
+    "411": {
+        "cluster_id": 411,
+        "template": "\\\"Không có thông tin nhận diện Mã số doanh nghiệp. bạn vui lòng thực hiện lại nghiệp vụ với ảnh GPKD rõ nét! \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "686": {
+        "cluster_id": 686,
+        "template": "\\\"Từ ngày \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "266": {
+        "cluster_id": 266,
+        "template": "\\\"Số giấy tờ nhận diện {0}. TB {1} \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "1006": {
+        "cluster_id": 1006,
+        "template": "\\\"BCCS_SALE:EUGPONFE_08:Dịch vụ bán hàng TOM690_12 cho phép lấy từ kho cửa hàng <*> - Kho DVTM <*> <*> <*> - <*> <*> hoặc kho chung (SOTHUONG_TT - Kho số thường đầu 10 số đấu nối trả trước;KHOSO_DCOM_DD - Kho số thường đấu nối Dcom và Di động) nhưng Số <*> nằm trong kho KHOSO_DB - Kho số chung Kênh Điểm bán \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "635": {
+        "cluster_id": 635,
+        "template": "<*> lệ khớp ảnh <*> nhỏ hơn <*> Bạn phải có quyền đặc biệt mới có thể thực hiện tiếp ! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "586": {
+        "cluster_id": 586,
+        "template": "\\\"Tổng tiền \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "261": {
+        "cluster_id": 261,
+        "template": "\\\"Không tìm thấy <*> <*> <*> \\\"",
+        "count": 7,
+        "anomaly_level": 0
+    },
+    "864": {
+        "cluster_id": 864,
+        "template": "\\\"BCCS_SALE:Thuê bao còn cam kết sử dụng đến ngày <*> bạn chỉ được chuyển sang trả trước khi TB hết thời gian cam kết sử dụng \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "393": {
+        "cluster_id": 393,
+        "template": "<*> R4073640 - Bạn có chắc chắn muốn Tạo yêu cầu Đổi sim? Thuê bao: <*> Số serial: <*> Lý do: Khách hàng yêu cầu do mất. hỏng sim. Nếu Bạn không chọn “Đổi sim có gọi xác minh Khách Hàng” (Dùng BOT tự động gọi tới KH). thì bạn phải chủ động gọi vào thuê bao đang đổi sim để kiểm tra lại nhu cầu đổi sim của khách hàng. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "197": {
+        "cluster_id": 197,
+        "template": "<*> <*> <*> <*> lớn hơn ngày hiện <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "407": {
+        "cluster_id": 407,
+        "template": "<*> OTP bạn nhập vào không đúng hoặc hết hạn. Bạn vui lòng nhấn gửi lại mã OTP. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1337": {
+        "cluster_id": 1337,
+        "template": "\\\"Giao dịch đang được thực hiện. vui lòng kiểm tra lại thông tin sau 10 phút. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "208": {
+        "cluster_id": 208,
+        "template": "\\\"java.net.SocketTimeoutException: Read timed out \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "27": {
+        "cluster_id": 27,
+        "template": "\\\"Bạn không có quyền <*> <*> đối với số đẹp Loai <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "631": {
+        "cluster_id": 631,
+        "template": "\\\"BCCS_SALE:Thuê bao không thuộc gói Viễn thông công ích. vui lòng chọn lí do khác \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "584": {
+        "cluster_id": 584,
+        "template": "\\\"BCCS_SALE:[SALE1103] Thông tin mã số cá nhân không đúng. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "328": {
+        "cluster_id": 328,
+        "template": "\\\"Không tìm thấy dịch vụ bán hàng. thuê bao <*> lý do <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "210": {
+        "cluster_id": 210,
+        "template": "\\\"Số <*> <*> \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "453": {
+        "cluster_id": 453,
+        "template": "<*> mặt hàng Sim trắng di động và homephone trong dịch vụ bán hàng <*> cho phép lấy từ kho nhân viên <*> - <*> <*> <*> nhưng Sim <*> đang thuộc kho <*> - <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "115": {
+        "cluster_id": 115,
+        "template": "\\\"BCCS_SALE:Mã OTP không hợp lệ \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "855": {
+        "cluster_id": 855,
+        "template": "<*> Không tìm thấy <*> <*> <*> <*> <*> \\\"",
+        "count": 3,
+        "anomaly_level": 3
+    },
+    "338": {
+        "cluster_id": 338,
+        "template": "\\\"Không tìm thấy thuê bao được đấu kit bằng serial đã nhập. vui lòng tìm kiếm lại theo số giấy tờ và isdn \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "612": {
+        "cluster_id": 612,
+        "template": "\\\"Tạo yêu cầu cấp lại số thành công. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "67": {
+        "cluster_id": 67,
+        "template": "\\\"Đổi gói cước thuê bao <*> từ gói cước <*> sang gói cước <*> Thay đổi khuyến mại thành công từ <*> sang <*> Thay đổi khuyến mại thành công từ <*> sang <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "290": {
+        "cluster_id": 290,
+        "template": "<*> Đã có lỗi xảy ra vui lòng thử lại sau. Xin cảm ơn! Exception \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "49": {
+        "cluster_id": 49,
+        "template": "\\\"Thông tin <*> <*> khách hàng nhận diện không chính xác. bạn vui lòng kiểm tra lại! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "770": {
+        "cluster_id": 770,
+        "template": "\\\"Lỗi truyền thiếu hồ sơ điện tử. \\\"",
+        "count": 2,
+        "anomaly_level": 1
+    },
+    "168": {
+        "cluster_id": 168,
+        "template": "\\\"BCCS_SALE:102:[SALE_R3666796_01] Trên 1 đường dây chỉ được phép đấu nối tối đa 1 thuê bao TIVI1. Bạn vui lòng chọn gói cước TIVI2 để tiếp tục thực hiện \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "206": {
+        "cluster_id": 206,
+        "template": "\\\"Chuyển nhượng thuê bao cùng đường dây. yêu cầu chuyển nhượng toàn bộ các thuê bao còn lại trên đường dây: <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "320": {
+        "cluster_id": 320,
+        "template": "\\\"Thuê bao đã được đăng kí thông tin. vui lòng kiểm tra lại! \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "250": {
+        "cluster_id": 250,
+        "template": "\\\"[BCCS_IM] EU103100016 - Không tìm thấy giá của mặt hàng \\\"",
+        "count": 6,
+        "anomaly_level": 0
+    },
+    "271": {
+        "cluster_id": 271,
+        "template": "\\\"[SALE1368] Thuê bao chưa chính chủ. tiếp tục thực hiện tìm kiếm theo OTP/MSCN/Số thường liên lạc \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "152": {
+        "cluster_id": 152,
+        "template": "\\\"Cập nhật <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "427": {
+        "cluster_id": 427,
+        "template": "\\\"BCCS_SALE:[SALE1366] Thiếu thông tin tỉnh/thành phố cho gói cước PC. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "761": {
+        "cluster_id": 761,
+        "template": "\\\"Thuê bao <*> <*> <*> <*> <*> <*> <*> <*> chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1241": {
+        "cluster_id": 1241,
+        "template": "<*> [SALE7] Tham số truyền vào không đủ(custReason) \\\"",
+        "count": 3,
+        "anomaly_level": 3
+    },
+    "624": {
+        "cluster_id": 624,
+        "template": "\\\"Đến ngày \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "148": {
+        "cluster_id": 148,
+        "template": "\\\"Không tìm thấy thông tin mã kết cuối trên hệ thống NIMS. Liên hệ đầu mối NIMS để check lại mã kết cuối: \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "1040": {
+        "cluster_id": 1040,
+        "template": "\\\"BCCS_SALE:Mệnh giá không hợp lệ! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "430": {
+        "cluster_id": 430,
+        "template": "\\\"Yêu cầu đề xuất lưu thiết bị của bạn chưa được xử lý. Vui lòng liên hệ quản lý. Thời gian tạo yêu cầu: <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1164": {
+        "cluster_id": 1164,
+        "template": "\\\"Tạo yêu cầu cấp lại số thành công. <*> User vào bán hàng đa kênh để thực hiện đấu nối luôn cho khách hàng. Mã đơn hàng: <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "330": {
+        "cluster_id": 330,
+        "template": "\\\"User chỉ thực hiện nghiệp vụ với CCCD gắn chip qua luồng xác thực NFC. Trường hợp KH đang sử dụng các giấy tờ cá nhân khác Thẻ căn cước. vui lòng Cập nhật chính chủ sang CCCD có gắn chip trước khi thực hiện nghiệp vụ và bắt buộc sử dụng điện thoại có tính năng NFC! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "137": {
+        "cluster_id": 137,
+        "template": "<*> Không lấy được toạ độ của nhân viên đang đứng. Vui lòng thử lại!. \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "140": {
+        "cluster_id": 140,
+        "template": "\\\"BCCS_PAYMENT:Hợp đồng đang có đề xuất giao lại chưa duyệt. Cần phê duyệt trước khi lập yêu cầu mới \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1202": {
+        "cluster_id": 1202,
+        "template": "\\\"R4080153 – Không có thông tin KH đã nhận diện để kiểm tra Đối soát dữ liệu. bạn vui lòng thao tác lại nhận diện và tìm kiếm lại \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "960": {
+        "cluster_id": 960,
+        "template": "\\\"Nghiệp vụ thực hiện sinh Hồ sơ điện tử không có thông tin Danh sách chứng từ. bạn vui lòng kiểm tra lại Vùng thông tin Hồ sơ! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "163": {
+        "cluster_id": 163,
+        "template": "\\\"Tìm kiếm danh sách hoãn chặn thành công. Tìm kiếm danh sách giao lại thành công. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1596": {
+        "cluster_id": 1596,
+        "template": "<*> Không có danh sách chương trình bán hàng lưu động đã đăng ký tại địa bàn đang đứng <*> <*> <*> <*> <*> <*> <*> <*> trả về từ hệ thống IM \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "312": {
+        "cluster_id": 312,
+        "template": "<*> tìm thấy <*> <*> <*> hợp <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1702": {
+        "cluster_id": 1702,
+        "template": "\\\"BCCS_SALE: Địa bàn không tồn tại hoặc không hoạt động \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "336": {
+        "cluster_id": 336,
+        "template": "\\\"Không tìm thấy khách hàng có thông tin Số <*> <*> : <*> . Mã khách hàng : <*> từ hệ thống BCCS_SALE \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "607": {
+        "cluster_id": 607,
+        "template": "<*> <*> Đã có lỗi xảy ra vui lòng thử lại sau. Xin cảm ơn! Exception \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "345": {
+        "cluster_id": 345,
+        "template": "\\\"Không tìm thấy thông tin nhân viên trên hệ thống Product. có thể do tên user của bạn chứa khoảng trắng. vui lòng kiểm tra lại: <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "347": {
+        "cluster_id": 347,
+        "template": "\\\"Hệ thống mBCCS vừa cập nhật phiên bản mới. Vui lòng vào store để cập nhật phiên bản và sử dụng. Xin cảm ơn!<link>itms-apps://itunes.apple.com/vn/app/app-store/id1367045504?l=vi&mt=8</link><link2></link2> \\\"",
+        "count": 3,
+        "anomaly_level": 0
+    },
+    "194": {
+        "cluster_id": 194,
+        "template": "\\\"Hủy đơn hàng thành công \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "339": {
+        "cluster_id": 339,
+        "template": "\\\"Hệ thống mBCCS vừa cập nhật phiên bản mới. Vui lòng click vào đường dẫn sau. trường hợp trước đây tải qua link cài riêng địa bàn vui lòng gỡ ra trước khi tải. Xin cảm ơn!<link>https://play.google.com/store/apps/details?id=com.viettel.bss.viettelpos.v4</link> \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "307": {
+        "cluster_id": 307,
+        "template": "<*> Thiếu thông tin <*> <*> <*> <*> \\\"",
+        "count": 4,
+        "anomaly_level": 0
+    },
+    "45": {
+        "cluster_id": 45,
+        "template": "\\\"Mã OTP bạn nhập vào không đúng hoặc đã hết hạn Vui lòng kiểm tra lại. \\\"",
+        "count": 5,
+        "anomaly_level": 0
+    },
+    "872": {
+        "cluster_id": 872,
+        "template": "<*> Chứng minh thư <*> đang có 10 thuê bao chính chủ. Vui lòng bỏ chọn 1 thuê bao để đăng kí mới. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "334": {
+        "cluster_id": 334,
+        "template": "\\\"BCCS_SALE <*> bao còn yêu cầu: Cong viec doi thiet bi chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "384": {
+        "cluster_id": 384,
+        "template": "\\\"Thực hiện chuyển ký yêu cầu thành công. Mã đơn hàng <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1422": {
+        "cluster_id": 1422,
+        "template": "\\\"R4174214 - Không tìm thấy thông tin Tìm kiếm thuê bao/TTKH. bạn vui lòng đăng nhập và thực hiện lại nghiệp vụ! \\\"",
+        "count": 2,
+        "anomaly_level": 1
+    },
+    "374": {
+        "cluster_id": 374,
+        "template": "\\\"User chỉ thực hiện nghiệp vụ với CCCD gắn chip qua luồng xác thực NFC. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "276": {
+        "cluster_id": 276,
+        "template": "\\\"Bạn còn 1 thiết bị trong kho quá 10 ngày kể từ thời điểm nhập hàng chưa xuất trả cấp trên hoặc cấp trên chưa nhập hàng. Danh sách serial - mã hàng (ngày nhập kho) <*> ( <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "884": {
+        "cluster_id": 884,
+        "template": "\\\". danh sách thiết bị được yêu cầu xóa: \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1385": {
+        "cluster_id": 1385,
+        "template": "\\\"BCCS_SALE:EUGPONFE_08:Dịch vụ bán hàng <*> cho phép lấy từ kho cửa hàng <*> - <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> nhưng Số <*> nằm trong kho <*> - Kho số thường phục vụ kênh <*> hàng trực tiếp \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "136": {
+        "cluster_id": 136,
+        "template": "\\\"Dữ liệu địa bàn cũ có nhiều hơn 1 địa chỉ sau thay đổi. vui lòng kiểm tra và chọn lại nếu hệ thống chưa fill đúng thông tin! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "562": {
+        "cluster_id": 562,
+        "template": "\\\"Giao dịch của bạn đã được tiếp nhận và đang trong quá trình xử lý. Xin cảm ơn! \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "696": {
+        "cluster_id": 696,
+        "template": "<*> vụ bán hàng <*> không cho phép đấu nối với mặt hàng <*> <*> <*> <*> <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "386": {
+        "cluster_id": 386,
+        "template": "<*> hàng Sim <*> status=0. connectionStatus=1. <*> offerTypeId=4} đã được đấu nối trước đó \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "171": {
+        "cluster_id": 171,
+        "template": "\\\"BCCS_SALE:[SALE1104] Lỗi trả về từ hệ thống MSCN:Số <*> không có số thường xuyên liên lạc là: <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1082": {
+        "cluster_id": 1082,
+        "template": "\\\"[SALE_1520879_1] Thuê bao tạo yêu cầu phê duyệt thanh lý không hoạt đông. Không tạo yêu cầu phê duyệt \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "791": {
+        "cluster_id": 791,
+        "template": "\\\"R4132493 - Ngày khách hàng hẹn: <*> <*> <*> <*> chưa đúng định dạng. Vui lòng nhập đúng định dạng: dd/MM/yy. \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "433": {
+        "cluster_id": 433,
+        "template": "\\\"[SALE2554] Bộ kit chưa được bán. không thể thực hiện đăng ký thông tin. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1631": {
+        "cluster_id": 1631,
+        "template": "\\\"[SALE849] Các trường thông tin thay đổi không yêu cầu chọn lý do có cấu hình giá tiền. bạn phải chọn lại lý do \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "1363": {
+        "cluster_id": 1363,
+        "template": "\\\"Thông tin Hồ sơ chuyển ký không đầy đủ thông tin. bạn vui lòng kiểm tra lại Vùng thông tin Hồ sơ! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "1039": {
+        "cluster_id": 1039,
+        "template": "\\\"java.lang.NumberFormatException: null \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "632": {
+        "cluster_id": 632,
+        "template": "<*> Không tìm thấy số lượng (hoặc số lượng = 0) của mặt hàng: <*> trong kho của đơn vị có mã: <*> trên hệ thống BCCS_IM \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "283": {
+        "cluster_id": 283,
+        "template": "<*> Thuê bao <*> không <*> <*> hoặc không <*> <*> trên hệ <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "252": {
+        "cluster_id": 252,
+        "template": "\\\"Thuê bao không tồn tại <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "331": {
+        "cluster_id": 331,
+        "template": "\\\"Không nhận diện được ảnh chân dung. \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "1307": {
+        "cluster_id": 1307,
+        "template": "<*> mặt hàng Sim trắng di động và homephone trong dịch vụ bán hàng <*> cho phép lấy từ kho nhân viên <*> - <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "698": {
+        "cluster_id": 698,
+        "template": "\\\"Thuê bao còn công việc chưa hoàn thành. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "285": {
+        "cluster_id": 285,
+        "template": "\\\"result <*> <*> <*> bản ghi thỏa mãn điều kiện \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "201": {
+        "cluster_id": 201,
+        "template": "\\\"Đề xuất hủy yêu cầu thành công! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "479": {
+        "cluster_id": 479,
+        "template": "\\\"Không thực hiện gộp nhóm FMC \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "26": {
+        "cluster_id": 26,
+        "template": "\\\"Thiếu tham số <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "602": {
+        "cluster_id": 602,
+        "template": "\\\"Từ chối đơn hàng thành công \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "822": {
+        "cluster_id": 822,
+        "template": "\\\"J32968 - Chưa truyền lên danh sách mã dịch vụ đấu nối. Vui lòng liên hệ quản trị để được trợ giúp! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "383": {
+        "cluster_id": 383,
+        "template": "<*> java.net.SocketException: <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "549": {
+        "cluster_id": 549,
+        "template": "<*> liệu đầu vào không hợp lệ. có thể chứa ký tự đặc biệt vui lòng nhập lại! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "217": {
+        "cluster_id": 217,
+        "template": "<*> <*> <*> <*> <*> <*> <*> <*> không chính xác. bạn vui lòng <*> <*> lại! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "544": {
+        "cluster_id": 544,
+        "template": "\\\"Doi ma PIN thanh cong \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    },
+    "348": {
+        "cluster_id": 348,
+        "template": "<*> Thuê bao đã tồn tại bản ghi yêu cầu phê duyệt thanh lý. không tạo yêu cầu phê duyệt mới thành công \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "421": {
+        "cluster_id": 421,
+        "template": "\\\"BCCS_SALE:Khi thực hiện đổi khuyến mại thuê bao thuộc nhóm Combo cứng. phải thực hiện đổi khuyến mại đồng thời cho tất cả các thuê bao thuộc nhóm và chính sách cước đóng trước phải chọn giống nhau. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "674": {
+        "cluster_id": 674,
+        "template": "<*> R4020592 - Thông tin thuê bao và số giấy tờ tìm kiếm không chính xác. bạn vui lòng thực hiện lại bước Tìm kiếm thuê bao! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "212": {
+        "cluster_id": 212,
+        "template": "\\\"Không tìm thấy thuê bao cùng đường dây trong hệ thống. Gửi hình ảnh trực tiếp cho đầu mối hệ thống BCCS_SALE để kiểm tra! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "117": {
+        "cluster_id": 117,
+        "template": "\\\"Không tìm thấy thuê bao cùng đường dây trong hệ thống. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "257": {
+        "cluster_id": 257,
+        "template": "\\\"BCCS_SALE <*> hiện thất bại do thuê bao có Arpu > <*> Vui lòng chọn lý do khác \\\"",
+        "count": 2,
+        "anomaly_level": 0
+    },
+    "918": {
+        "cluster_id": 918,
+        "template": "\\\"Kiểm tra hệ thống QLHS theo TTKH của số thuê bao {0}: không có thông tin hồ sơ cũ chính xác để đối chiếu- \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "196": {
+        "cluster_id": 196,
+        "template": "\\\"Khách hàng cũ nhưng không có dữ liệu eKYC và hồ sơ cũ trên QLHS lỗi/không đạt tỷ lệ: <*> hàng không có dữ liệu eKYC. Tỉ lệ khớp ảnh trực tiếp <*> và khớp ảnh so với hồ sơ cũ <*> nhỏ hơn 60.00%. Không được phép thực hiện tiếp nghiệp vụ. Bạn sử dụng chức năng Sau bán di động/Xác minh chính chủ thuê bao để thực hiện! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "533": {
+        "cluster_id": 533,
+        "template": "<*> Thuê bao <*> và số giấy tờ <*> không khớp trên hệ thống. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "227": {
+        "cluster_id": 227,
+        "template": "<*> vụ không cho phép dùng ảnh đã có sẵn. Bạn vui lòng chụp ảnh chứng minh thư khách hàng đúng quy định để thực hiện tiếp nghiệp vụ! \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "712": {
+        "cluster_id": 712,
+        "template": "\\\"Thuê bao đang ở trạng thái đã kích hoạt. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "162": {
+        "cluster_id": 162,
+        "template": "\\\"Chính sách chưa khai báo cước đóng trước tại Dia ban : <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "128": {
+        "cluster_id": 128,
+        "template": "\\\"Gửi mã OTP đến số điện thoại <*> thành công. Nếu SĐT không đúng. vui lòng cập nhật lại trên hệ thống PRODUCT. User đã lưu 2 thiết bị : <*> <*> không thể lưu thêm thiết bị. \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "191": {
+        "cluster_id": 191,
+        "template": "<*> mặt hàng Sim trắng di động và homephone trong dịch vụ bán hàng <*> cho phép lấy từ kho nhân viên <*> - <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "715": {
+        "cluster_id": 715,
+        "template": "<*> <*> <*> <*> <*> <*> <*> <*> <*> <*> qua han chua thuc hien nop tien: <*> Tong so <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "322": {
+        "cluster_id": 322,
+        "template": "\\\"Bạn phải chọn lý do có tính phí phục vụ theo chính sách quy định \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "688": {
+        "cluster_id": 688,
+        "template": "\\\"YCCM đã được sửa sai. không được phép hoàn phí \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "714": {
+        "cluster_id": 714,
+        "template": "\\\"He thong VSA: Mật khẩu mới không được <*> <*> <*> <*> <*> <*> \\\"",
+        "count": 1,
+        "anomaly_level": 0
+    },
+    "644": {
+        "cluster_id": 644,
+        "template": "\\\"ROSME_00008:Đơn hàng không ở trạng thái hỗ trợ \\\"",
+        "count": 1,
+        "anomaly_level": 1
+    }
+}
